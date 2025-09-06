@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Todo List App</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="https://cdn.jsdelivr.net/npm/tsparticles@2.11.1/tsparticles.bundle.min.js"></script>
+
+</head>
+<body>
+    <div id="tsparticles"></div>
+
+    <div class="page-container">
+        <div class="todo-section">
+            <h1>Todo List</h1>
+            <div class="todo-container">
+                <div class="input-container">
+                    <input type="text" id="taskName" placeholder="Task Name" />
+                    <div class="image-placeholder">
+                        <span>&#x1F5BC;</span>
+                    </div>
+                </div>
+                <div class="form-row">
+                    <select id="priority">
+                        <option value="High">High</option>
+                        <option value="Medium">Medium</option>
+                        <option value="Low">Low</option>
+                    </select>
+                    <input type="date" id="startDate" />
+                    <input type="date" id="dueDate" />
+                    <button id="addTaskBtn">Add</button>
+                </div>
+                <div class="task-table">
+                    <h2>Tasks</h2>
+                    <table>
+                        <thead>
+                            <tr>
+                                <th>Task Name</th>
+                                <th>Start Date</th>
+                                <th>Due Date</th>
+                                <th>Priority</th>
+                                <th>Status</th>
+                                <th>Actions</th>
+                            </tr>
+                        </thead>
+                        <tbody id="taskTableBody"></tbody>
+                    </table>
+                </div>
+            </div>
+        </div>
+        <div class="profile-section">
+            <div class="profile-circle" id="profileUpload">
+                <img id="profileImage" src="profile.jpg" alt="Profile" class="profile-image">
+                <input type="file" id="profileImageUpload" accept="image/*" style="display: none;">
+            </div>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
